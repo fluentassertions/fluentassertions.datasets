@@ -215,7 +215,7 @@ public class DataRowCollectionEquivalencyStep : EquivalencyStep<DataRowCollectio
 
             foreach (var value in values)
             {
-                hash = hash * 389 ^ value.GetHashCode();
+                hash = (hash * 389) ^ value.GetHashCode();
             }
 
             return hash;
